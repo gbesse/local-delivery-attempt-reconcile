@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Rapprocher les accusés de réception et les tentatives enregistrées', 'en': 'Reconcile acknowledgements with recorded delivery attempts', 'es': 'Conciliar acuses con intentos de entrega registrados'}

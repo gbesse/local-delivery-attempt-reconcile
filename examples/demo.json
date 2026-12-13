@@ -1,0 +1,11 @@
+{
+  "attempts": [
+    "a",
+    "a",
+    "b"
+  ],
+  "acknowledgements": [
+    "a",
+    "z"
+  ]
+}

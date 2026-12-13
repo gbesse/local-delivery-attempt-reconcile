@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-delivery-attempt-reconcile"
+version = "0.1.0a1"
+description = "FR: Rapprocher les accusés de réception et les tentatives enregistrées | EN: Reconcile acknowledgements with recorded delivery attempts | ES: Conciliar acuses con intentos de entrega registrados"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+local-delivery-attempt-reconcile = "local_delivery_attempt_reconcile.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["local_delivery_attempt_reconcile*"]
